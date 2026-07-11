@@ -1,0 +1,19 @@
+# Node.js dependencies
+node_modules/
+
+# Cordova/Android build files (if generated here)
+platforms/
+plugins/
+*.apk
+*.keystore
+local.properties
+
+# Environment files
+.env
+.env.*
+
+# IDE and OS artifacts
+.DS_Store
+.vscode/
+.idea/
+*.log
